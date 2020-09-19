@@ -1,0 +1,1 @@
+Netwalk can be formulated for an integer programming simulation of multicommodity network flow
